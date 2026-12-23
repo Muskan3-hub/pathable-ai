@@ -1,0 +1,14 @@
+# Example data.yaml for a fine-tuned obstruction detector.
+# Copy it next to your dataset and change the paths.
+# YOLO resolves relative paths from the dataset file location when possible,
+# or use absolute paths.
+path: ml/data/obstructions
+train: images/train
+val: images/val
+
+names:
+  0: pothole
+  1: damaged_footpath
+  2: uneven_surface
+  3: construction_barrier
+  4: pathway_blockage

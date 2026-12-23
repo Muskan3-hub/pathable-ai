@@ -1,0 +1,40 @@
+# Environment files (keep the example)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Uploaded report images (local development)
+backend/uploads/
+
+# Node
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# ML artifacts (weights and datasets are not committed)
+ml/models/*
+!ml/models/.gitkeep
+!ml/models/README.md
+ml/data/*
+!ml/data/.gitkeep
+!ml/data/README.md
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

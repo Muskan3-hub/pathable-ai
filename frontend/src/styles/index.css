@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
+
+.leaflet-container {
+  font-family: inherit;
+  background: #e2e8f0;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  width: auto !important;
+  min-width: 220px;
+  max-width: 280px;
+}
+
+.pathable-marker,
+.pathable-user-marker,
+.pathable-selected-marker {
+  background: transparent;
+  border: 0;
+}

@@ -1,0 +1,20 @@
+{
+  "elements": [
+    { "type": "node", "id": 1, "lat": 28.63000, "lon": 77.21000, "tags": { "name": "origin" } },
+    { "type": "node", "id": 2, "lat": 28.63020, "lon": 77.21040 },
+    { "type": "node", "id": 3, "lat": 28.63040, "lon": 77.21080 },
+    { "type": "node", "id": 4, "lat": 28.63060, "lon": 77.21120, "tags": { "name": "destination" } },
+    { "type": "node", "id": 5, "lat": 28.63030, "lon": 77.21060, "tags": { "highway": "steps" } },
+    { "type": "node", "id": 6, "lat": 28.63050, "lon": 77.21100 },
+    { "type": "node", "id": 7, "lat": 28.63010, "lon": 77.21090 },
+    { "type": "node", "id": 8, "lat": 28.63030, "lon": 77.21130 },
+    { "type": "node", "id": 9, "lat": 28.63010, "lon": 77.21020, "tags": { "highway": "crossing", "crossing": "zebra" } },
+    { "type": "node", "id": 10, "lat": 28.63045, "lon": 77.21100 },
+
+    { "type": "way", "id": 101, "nodes": [1, 2, 3, 4], "tags": { "highway": "footway", "surface": "asphalt", "smoothness": "good", "width": "1.5" } },
+    { "type": "way", "id": 102, "nodes": [2, 5, 6, 4], "tags": { "highway": "steps", "surface": "concrete", "incline": "15%" } },
+    { "type": "way", "id": 103, "nodes": [2, 7, 8, 4], "tags": { "highway": "footway", "surface": "asphalt", "smoothness": "excellent", "width": "1.8", "ramp": "yes", "wheelchair": "yes" } },
+    { "type": "way", "id": 104, "nodes": [1, 9, 4], "tags": { "highway": "footway", "footway": "crossing", "surface": "asphalt", "crossing": "zebra" } },
+    { "type": "way", "id": 105, "nodes": [3, 10, 4], "tags": { "highway": "footway", "surface": "gravel", "smoothness": "bad", "width": "0.8" } }
+  ]
+}
